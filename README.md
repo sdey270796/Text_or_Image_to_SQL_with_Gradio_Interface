@@ -1,5 +1,7 @@
 # DeepSeek Text-to-SQL, Analytics & Auto-Charting Studio
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sdey270796/Text_or_Image_to_SQL_with_Gradio_Interface/blob/main/Text_to_SQL_with_Gradio.ipynb)
+
 An AI-powered Text-to-SQL application that converts natural-language questions into executable SQL queries using DeepSeek API. Built with Python, SQLite, Pandas, Matplotlib, and Gradio, the application enables users to upload database schemas, import CSV datasets, generate SQL queries, execute them automatically, correct execution errors, and obtain AI-generated analytical insights.
 
 ---
