@@ -360,4 +360,4 @@ This project explores the practical application of Large Language Models in data
 
 ## License
 
-This project is intended for educational, research, and development purposes. Please add an appropriate open-source licence before redistributing the repository.
+This project is licensed under the MIT License. See the LICENSE file for details.
